@@ -4,7 +4,7 @@ Finance student at Miami University (Class of 2027) who builds software, mostly 
 
 ## Building now
 
-**[ListingLens](https://github.com/arsmith0922/listing-lens)**: an AI tool, in development, that will assess companies entering U.S. public markets (IPO, SPAC, reverse merger, direct listing) for integrity and delisting risk, citing every claim to its SEC filing. Built so far: the SEC EDGAR data layer, cited XBRL extraction and a versioned ruleset of Nasdaq listing standards. Python, strict typing, 600+ tests.
+**[ListingLens](https://github.com/arsmith0922/listing-lens)**: an AI tool, in development, that will assess companies entering U.S. public markets (IPO, SPAC, reverse merger, direct listing) for integrity and delisting risk, citing every claim to its SEC filing. Built so far: the SEC EDGAR data layer, cited XBRL extraction and a versioned ruleset of Nasdaq listing standards. Python, strict typing, 3,400+ tests.
 
 ## Also built
 
